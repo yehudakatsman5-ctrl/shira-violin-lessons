@@ -1,0 +1,7 @@
+# Vercel build ignore file
+.git
+.gitignore
+README.md
+.env.example
+.env
+.env.local
